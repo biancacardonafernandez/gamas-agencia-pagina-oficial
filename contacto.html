@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - GAM+ Agencia Creativa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+</head>
+<body>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "GAM+ Agencia Creativa - Contacto",
+      "url": "https://www.gamplus.com/contacto",
+      "logo": "https://www.gamplus.com/img/logo%20gamas%20sin%20fondo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Customer Service",
+        "telephone": "+591-764-914-15",
+        "email": "gamas@gamplus.com"
+      }
+    }
+    </script>
+    <!-- ============ HEADER & NAVIGATION ============ -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Navegación principal">
+            <div class="logo">
+                <i class="fas fa-gamepad" aria-hidden="true"></i> <span>GAM+</span>
+            </div>
+            <button class="nav-toggle" aria-label="Abrir menú"><i class="fas fa-bars" aria-hidden="true"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="portfolio.html">Proyectos</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+            <a class="btn-header" href="https://www.instagram.com/gammas_studios/" target="_blank" rel="noopener" aria-label="Ir a Instagram de GAM+">Hablemos</a>
+        </nav>
+    </header>
+
+    <main>
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Ponte en <span class="orange">Contacto</span></h1>
+                <p>Queremos escuchar sobre tu proyecto. Cuéntanos tus ideas y hagamos juntos algo extraordinario.</p>
+            </div>
+            <div class="hero-graphic">
+                <div style="font-size: 4rem; color: var(--turquoise);">
+                    💬
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact" aria-label="Formulario de contacto e información">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2 style="font-size: 1.4rem; color: var(--dark); margin-bottom: 2rem; font-weight: 700;">Información de Contacto</h2>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-label="Ubicación">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>Sacaba km 2<br>Tu Ciudad, País</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-label="Teléfono">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p><a href="tel:+59176491415">76491415</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-label="Correo electrónico">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:gamas@gamplus.com">gamas@gamplus.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-label="Horarios de atención">
+                            <i class="fas fa-clock" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <h3>Horarios</h3>
+                            <p>Lunes - Viernes: 9:00 AM - 6:00 PM<br>Sábado: 10:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #ddd;">
+                        <h3 style="font-weight: 700; margin-bottom: 1rem;">Síguenos en Redes</h3>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/profile.php?id=61590248171739" title="Facebook" aria-label="Síguenos en Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/gammas_studios/" title="Instagram" aria-label="Síguenos en Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h2 style="font-size: 1.4rem; color: var(--dark); margin-bottom: 1.5rem; font-weight: 700;">Envíanos un Mensaje</h2>
+                    
+                    <form id="contactForm" aria-label="Formulario de contacto">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo <span aria-label="requerido">*</span></label>
+                            <input type="text" id="name" name="name" required placeholder="Tu nombre" aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico <span aria-label="requerido">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="tu@email.com" aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 (234) 567-890">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Empresa / Emprendimiento</label>
+                            <input type="text" id="company" name="company" placeholder="Nombre de tu empresa">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje <span aria-label="requerido">*</span></label>
+                            <textarea id="message" name="message" required placeholder="Cuéntanos sobre tu proyecto..." aria-required="true"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;" aria-label="Enviar formulario de contacto">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar Mensaje
+                        </button>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div class="success-message" aria-live="polite" aria-atomic="true">
+                        <i class="fas fa-check-circle" style="font-size: 2rem; margin-bottom: 0.5rem; aria-hidden: true;"></i>
+                        <h3 style="margin: 0.5rem 0; font-size: 1.2rem;">¡Gracias por tu Mensaje!</h3>
+                        <p style="margin: 0.5rem 0;">Te responderemos a la brevedad posible para cotizar tu pedido.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVICES SECTION ============ -->
+    <section style="background: var(--bg-light);" aria-label="Servicios disponibles">
+        <div class="container">
+            <p class="section-label">NUESTROS SERVICIOS</p>
+            <h2 class="section-title">¿En Qué Podemos Ayudarte?</h2>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <article style="background: white; padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.08);">
+                    <div style="font-size: 3rem; color: var(--orange); margin-bottom: 1rem;" aria-label="Icono de producción audiovisual">🎬</div>
+                    <h3 style="font-size: 1.2rem; color: var(--dark); margin-bottom: 0.5rem;">Producción Audiovisual</h3>
+                    <p style="color: #666; font-size: 0.95rem;">Videos comerciales, corporativos y contenido multimedia de alta calidad.</p>
+                </article>
+
+                <article style="background: white; padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.08);">
+                    <div style="font-size: 3rem; color: var(--turquoise); margin-bottom: 1rem;" aria-label="Icono de diseño gráfico">🎈</div>
+                    <h3 style="font-size: 1.2rem; color: var(--dark); margin-bottom: 0.5rem;">Diseño Gráfico</h3>
+                    <p style="color: #666; font-size: 0.95rem;">Diseño de marca, identidad visual y piezas gráficas personalizadas.</p>
+                </article>
+
+                <article style="background: white; padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.08);">
+                    <div style="font-size: 3rem; color: var(--yellow); margin-bottom: 1rem;" aria-label="Icono de campañas digitales">📱</div>
+                    <h3 style="font-size: 1.2rem; color: var(--dark); margin-bottom: 0.5rem;">Campañas Digitales</h3>
+                    <p style="color: #666; font-size: 0.95rem;">Estrategias de marketing digital y campañas publicitarias integradas.</p>
+                </article>
+
+                <article style="background: white; padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.08);">
+                    <div style="font-size: 3rem; color: var(--orange); margin-bottom: 1rem;" aria-label="Icono de fotografía">📸</div>
+                    <h3 style="font-size: 1.2rem; color: var(--dark); margin-bottom: 0.5rem;">Content Creation</h3>
+                    <p style="color: #666; font-size: 0.95rem;">Fotografía profesional y gestión de redes sociales.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo" style="margin-bottom: 1rem;">
+                         <span style="background: linear-gradient(90deg, var(--orange), var(--turquoise)) text; -webkit-text-fill-color: transparent;">GAM+</span>
+                    </div>
+                    <p>Agencia creativa dedicada a transformar ideas en soluciones visuales impactantes.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="portfolio.html">Portafolio</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=61590248171739" title="Facebook" aria-label="Síguenos en Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/gammas_studios/" title="Instagram" aria-label="Síguenos en Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 GAM+ - Agencia Creativa. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.min.js" defer></script>
+</body>
+</html>

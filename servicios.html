@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - GAM+ Agencia Creativa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+</head>
+<body>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "GAM+ Agencia Creativa - Servicios",
+      "url": "https://www.gamplus.com/servicios",
+      "logo": "https://www.gamplus.com/img/logo%20gamas%20sin%20fondo.png"
+    }
+    </script>
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Navegación principal">
+            <div class="logo">
+                 <span>GAM+</span>
+            </div>
+            <button class="nav-toggle" aria-label="Abrir menú"><i class="fas fa-bars" aria-hidden="true"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="portfolio.html">Proyectos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <a class="btn-header" href="https://www.instagram.com/gammas_studios/" target="_blank" rel="noopener" aria-label="Ir a Instagram de GAM+">Hablemos</a>
+        </nav>
+    </header>
+
+    <main>
+    <section class="services-hero">
+        <div class="container">
+            <div class="services-intro">
+                <div>
+                    <p class="section-label">PACKETES PUBLICITARIOS</p>
+                    <h1 class="section-title">Elige tu paquete <span class="orange">de publicidad</span></h1>
+                    <p class="section-subtitle">Tenemos paquetes económicos, básicos y premium pensados para que encuentres la mejor opción según tu presupuesto y necesidades.</p>
+                </div>
+                <div>
+                    <div class="hero-graphic" style="min-height: 300px;">
+                        <img src="./img/logo gamas sin fondo.png" alt="GAM+" style="max-width: 100%; height: auto;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-packages">
+        <div class="container">
+            <div class="package-grid">
+                <div class="package-card" data-title="Económico" data-price="450" data-description="Paquete ideal para marcas pequeñas que comienzan con publicidad digital.">
+                    <h2>Paquete Económico</h2>
+                    <p class="package-price">450 Bs</p>
+                    <ul aria-label="Características del paquete económico">
+                        <li>Diseño de 1 pieza gráfica</li>
+                        <li>1 publicación para redes sociales</li>
+                        <li>Revisión básica</li>
+                        <li>Entrega en 5 días</li>
+                    </ul>
+                    <div class="package-footer">
+                        <button type="button" class="btn btn-primary package-select" aria-label="Seleccionar paquete económico">Seleccionar</button>
+                    </div>
+                </div>
+
+                <div class="package-card" data-title="Básico" data-price="900" data-description="Paquete equilibrado para impulsar campañas con mayor presencia y diseño.">
+                    <h2>Paquete Básico</h2>
+                    <p class="package-price">900 Bs</p>
+                    <ul aria-label="Características del paquete básico">
+                        <li>Diseño de 3 piezas gráficas</li>
+                        <li>1 video corto (15s)</li>
+                        <li>2 revisiones</li>
+                        <li>Entrega en 7 días</li>
+                    </ul>
+                    <div class="package-footer">
+                        <button type="button" class="btn btn-primary package-select" aria-label="Seleccionar paquete básico">Seleccionar</button>
+                    </div>
+                </div>
+
+                <div class="package-card" data-title="Premium" data-price="1600" data-description="Paquete completo para una campaña de alto impacto y presencia digital.">
+                    <h2>Paquete Premium</h2>
+                    <p class="package-price">1600 Bs</p>
+                    <ul aria-label="Características del paquete premium">
+                        <li>Diseño de 5 piezas gráficas</li>
+                        <li>1 video completo</li>
+                        <li>Gestión de campaña</li>
+                        <li>3 revisiones</li>
+                    </ul>
+                    <div class="package-footer">
+                        <button type="button" class="btn btn-primary package-select" aria-label="Seleccionar paquete premium">Seleccionar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="serviceModal" class="service-modal" aria-hidden="true" role="dialog" aria-labelledby="serviceModalTitle" aria-modal="true">
+                <div class="service-modal-content">
+                    <button id="serviceModalClose" class="modal-close" aria-label="Cerrar formulario"><i class="fas fa-times" aria-hidden="true"></i></button>
+                    <div class="service-modal-grid">
+                        <div class="package-summary" id="packageSummary">
+                            <h3 id="serviceModalTitle">Resumen del paquete seleccionado</h3>
+                            <p id="selectedPackageDesc">Selecciona un paquete para ver más detalles y activar el formulario de pago.</p>
+                            <div class="summary-details">
+                                <div class="summary-item">
+                                    <span>Paquete</span>
+                                    <strong id="selectedPackageName">Ninguno</strong>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Precio</span>
+                                    <strong id="selectedPackagePrice">0 Bs</strong>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Entrega</span>
+                                    <strong>Instantáneo</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="services-form" id="servicesForm">
+                            <form id="packageForm">
+                                <h3>Llena tus datos y procede al pago</h3>
+                                <p>Completa el formulario para continuar con la compra y pagar tu paquete publicitario.</p>
+
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="clientName">Nombre Completo</label>
+                                        <input type="text" id="clientName" name="clientName" required placeholder="Tu nombre completo">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="clientEmail">Correo Electrónico</label>
+                                        <input type="email" id="clientEmail" name="clientEmail" required placeholder="tu@correo.com">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="clientPhone">Teléfono</label>
+                                        <input type="tel" id="clientPhone" name="clientPhone" placeholder="+591 7XX XXX XXX">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="companyName">Empresa / Marca</label>
+                                        <input type="text" id="companyName" name="companyName" placeholder="Nombre de tu marca">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="servicePackage">Paquete Seleccionado</label>
+                                        <input type="text" id="servicePackage" name="servicePackage" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="servicePrice">Precio</label>
+                                        <input type="text" id="servicePrice" name="servicePrice" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cardNumber">Número de Tarjeta</label>
+                                        <input type="text" id="cardNumber" name="cardNumber" required placeholder="XXXX XXXX XXXX XXXX">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cardName">Nombre en la Tarjeta</label>
+                                        <input type="text" id="cardName" name="cardName" required placeholder="Nombre completo">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cardExpiry">Fecha de Expiración</label>
+                                        <input type="text" id="cardExpiry" name="cardExpiry" required placeholder="MM/AA">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cardCvc">CVC</label>
+                                        <input type="text" id="cardCvc" name="cardCvc" required placeholder="123">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="messageRequest">Comentarios / Detalles</label>
+                                        <textarea id="messageRequest" name="messageRequest" placeholder="Describe tu proyecto o requerimientos adicionales..."></textarea>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Pagar y Comprar Paquete</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- ============ FOOTER ============ -->
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo" style="margin-bottom: 1rem;">
+                         <span style="background: linear-gradient(90deg, var(--orange), var(--turquoise)) text; -webkit-text-fill-color: transparent;">GAM+</span>
+                    </div>
+                    <p>Agencia creativa dedicada a transformar ideas en soluciones visuales impactantes.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="portfolio.html">Portafolio</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=61590248171739" title="Facebook" aria-label="Síguenos en Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/gammas_studios/" title="Instagram" aria-label="Síguenos en Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 GAM+ - Agencia Creativa. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.min.js" defer></script>
+</body>
+</html>

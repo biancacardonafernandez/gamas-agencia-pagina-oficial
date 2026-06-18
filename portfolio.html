@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - GAM+ Agencia Creativa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+</head>
+<body>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "GAM+ Agencia Creativa - Portafolio",
+      "url": "https://www.gamplus.com/portfolio",
+      "logo": "https://www.gamplus.com/img/logo%20gamas%20sin%20fondo.png"
+    }
+    </script>
+    <!-- ============ HEADER & NAVIGATION ============ -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Navegación principal">
+            <div class="logo">
+                <span>GAM+</span>
+            </div>
+            <button class="nav-toggle" aria-label="Abrir menú"><i class="fas fa-bars" aria-hidden="true"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="portfolio.html" class="active">Proyectos</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <a class="btn-header" href="https://www.instagram.com/gammas_studios/" target="_blank" rel="noopener" aria-label="Ir a Instagram de GAM+">Hablemos</a>
+        </nav>
+    </header>
+
+    <main>
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nuestro <span class="orange">Portafolio</span></h1>
+                <p>Explora nuestros trabajos más destacados y conoce cómo transformamos ideas en realidad.</p>
+            </div>
+            <div class="hero-graphic">
+                <div style="font-size: 4rem; color: var(--turquoise);">
+                    🖼️
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PORTFOLIO SECTION ============ -->
+    <section class="portfolio" aria-label="Galería de portafolio">
+        <div class="container">
+            <p class="section-label">GALERÍA DE TRABAJOS</p>
+            <h2 class="section-title">Nuestros <span class="orange">Proyectos</span></h2>
+
+            <!-- Filter Buttons -->
+            <div class="filters" role="group" aria-label="Filtros de categoría">
+                <button class="filter-btn active" data-filter="all" aria-pressed="true">
+                    <i class="fas fa-star" aria-hidden="true"></i> Todos
+                </button>
+                <button class="filter-btn" data-filter="audiovisual" aria-pressed="false">
+                    <i class="fas fa-video" aria-hidden="true"></i> Audiovisual
+                </button>
+                <button class="filter-btn" data-filter="graphics" aria-pressed="false">
+                    <i class="fas fa-image" aria-hidden="true"></i> Piezas Gráficas
+                </button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery">
+                <div class="gallery-item has-media" data-category="audiovisual" data-title="Video de sonido" data-description="Edición audiovisual con enfoque en ritmo y storytelling." data-type="video" data-src="./img/EV Sonido - Resultado final.mp4">
+                    <div class="placeholder" style="background: linear-gradient(135deg, rgba(29,209,161,0.3), rgba(29,209,161,0.1));">
+                        <i class="fas fa-video"></i>
+                        <video muted loop playsinline><source src="./img/EV Sonido - Resultado final.mp4"></video>
+                    </div>
+                    <span class="category-badge">Audiovisual</span>
+                </div>
+
+                <div class="gallery-item has-media" data-category="audiovisual" data-title="Video foro" data-description="Producción audiovisual de evento con estética cromática." data-type="video" data-src="./img/FORO 2 RUEDA DE COLOR BIANCA CARDONA.mp4">
+                    <div class="placeholder" style="background: linear-gradient(135deg, rgba(29,209,161,0.3), rgba(29,209,161,0.1));">
+                        <i class="fas fa-video"></i>
+                        <video muted loop playsinline><source src="./img/FORO 2 RUEDA DE COLOR BIANCA CARDONA.mp4"></video>
+                    </div>
+                    <span class="category-badge">Audiovisual</span>
+                </div>
+
+                <div class="gallery-item has-media" data-category="audiovisual" data-title="Spot promocional" data-description="Guion visual y edición para pieza promocional impactante." data-type="video" data-src="./img/spot prueba.mp4">
+                    <div class="placeholder" style="background: linear-gradient(135deg, rgba(29,209,161,0.3), rgba(29,209,161,0.1));">
+                        <i class="fas fa-video"></i>
+                        <video muted loop playsinline><source src="./img/spot prueba.mp4"></video>
+                    </div>
+                    <span class="category-badge">Audiovisual</span>
+                </div>
+
+                <div class="gallery-item has-media" data-category="audiovisual" data-title="Chroma Key" data-description="Video con edición de chroma key para resultados profesionales." data-type="video" data-src="./img/Elaboración de Chroma Key Bianca Cardona.mp4">
+                    <div class="placeholder" style="background: linear-gradient(135deg, rgba(29,209,161,0.3), rgba(29,209,161,0.1));">
+                        <i class="fas fa-video"></i>
+                        <video muted loop playsinline><source src="./img/Elaboración de Chroma Key Bianca Cardona.mp4"></video>
+                    </div>
+                    <span class="category-badge">Audiovisual</span>
+                </div>
+
+                <!-- PIEZAS GRÁFICAS SECTION -->
+                <div class="gallery-item has-media" data-category="graphics" data-title="Photobashing" data-description="Pieza gráfica compuesta con retoque creativo para alto impacto." data-type="image" data-src="./img/photobashing despues.png">
+                    <div class="placeholder" style="background: linear-gradient(135deg, rgba(255,215,61,0.3), rgba(255,215,61,0.1));">
+                        <i class="fas fa-palette"></i>
+                        <img src="./img/photobashing despues.png" alt="Photobashing después">
+                    </div>
+                    <span class="category-badge">Gráfica</span>
+                </div>
+
+                <div class="gallery-item has-media" data-category="graphics" data-title="Gráfica Boba Lab" data-description="Diseño gráfico moderno pensado para identidad visual." data-type="image" data-src="./img/pieza grafica boba lab.png">
+                    <div class="placeholder" style="background: linear-gradient(135deg, rgba(255,215,61,0.3), rgba(255,215,61,0.1));">
+                        <i class="fas fa-palette"></i>
+                        <img src="./img/pieza grafica boba lab.png" alt="Boba Lab">
+                    </div>
+                    <span class="category-badge">Gráfica</span>
+                </div>
+
+                <div class="gallery-item has-media" data-category="graphics" data-title="Cosecha Digital" data-description="Arte digital para contenidos de temporada y comunidad." data-type="image" data-src="./img/pieza grafica para mi cosecha.png">
+                    <div class="placeholder" style="background: linear-gradient(135deg, rgba(255,215,61,0.3), rgba(255,215,61,0.1));">
+                        <i class="fas fa-palette"></i>
+                        <img src="./img/pieza grafica para mi cosecha.png" alt="Cosecha Digital">
+                    </div>
+                    <span class="category-badge">Gráfica</span>
+                </div>
+
+                <div class="gallery-item has-media" data-category="graphics" data-title="Anuncio Facebook" data-description="Diseño publicitario optimizado para redes sociales." data-type="image" data-src="./img/facebook.jpg">
+                    <div class="placeholder" style="background: linear-gradient(135deg, rgba(255,215,61,0.3), rgba(255,215,61,0.1));">
+                        <i class="fas fa-palette"></i>
+                        <img src="./img/facebook.jpg" alt="Anuncio Facebook">
+                    </div>
+                    <span class="category-badge">Gráfica</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="portfolioModal" class="portfolio-modal" aria-hidden="true">
+        <div class="modal-content">
+            <button id="modalClose" class="modal-close" aria-label="Cerrar"><i class="fas fa-times"></i></button>
+            <div class="modal-grid">
+                <div class="modal-media" id="modalMedia"></div>
+                <div class="modal-info">
+                    <span class="category-badge" id="modalCategory">Categoría</span>
+                    <h3 id="modalTitle">Título del proyecto</h3>
+                    <p id="modalDescription">Descripción del proyecto o la pieza seleccionada.</p>
+                    <div class="modal-details">
+                        <p><strong>Tipo:</strong> <span id="modalType">Imagen</span></p>
+                        <p><strong>Formato:</strong> 16:9</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ CTA SECTION ============ -->
+    <section style="background: var(--bg-light); padding: 3rem 2rem;" aria-label="Llamada a la acción">
+        <div class="container">
+            <div class="cta-section">
+                <h2>¿Viste algo que te Gustó?</h2>
+                <p>Cuéntanos sobre tu proyecto y hagamos juntos algo extraordinario.</p>
+                <a href="contacto.html" class="btn btn-primary">Solicita tu Cotización →</a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+     <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo" style="margin-bottom: 1rem;">
+                         <span style="background: linear-gradient(90deg, var(--orange), var(--turquoise)) text; -webkit-text-fill-color: transparent;">GAM+</span>
+                    </div>
+                    <p>Agencia creativa dedicada a transformar ideas en soluciones visuales impactantes.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="portfolio.html">Portafolio</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=61590248171739" title="Facebook" aria-label="Síguenos en Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/gammas_studios/" title="Instagram" aria-label="Síguenos en Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 GAM+ - Agencia Creativa. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.min.js" defer></script>
+</body>
+</html>
+</html>
